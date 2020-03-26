@@ -3,6 +3,7 @@
 * GitHub
 * PyPI
 * astroconda
+* Zenodo
 
 # Lack of milestone
 
