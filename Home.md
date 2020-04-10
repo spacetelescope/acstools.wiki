@@ -25,6 +25,7 @@
 16. Upload `dist/*.tar.gz` to Zenodo (requires write access to Zenodo page)
 17. Edit release tag on GitHub to add change log
 18. Open a PR on `astroconda/astroconda-contrib` to update recipe
+19. Check https://readthedocs.org/projects/acstools/builds/
 
 # Lack of milestone
 
