@@ -22,7 +22,7 @@ Check the logs under Actions. This should be done automatically when a GitHub Re
 
 # Other release outlets
 
-* Open a PR on `astroconda/astroconda-contrib` to update recipe. Usually this is done together with `synphot`.
+* Open a PR on `astroconda/astroconda-contrib` to update recipe.
 * Download the release tarball from PyPI and upload it to Zenodo.
 * Check https://readthedocs.org/projects/acstools/builds/
 
