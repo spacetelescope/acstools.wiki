@@ -3,7 +3,6 @@
 * GitHub
 * PyPI (bot picks up from GitHub release)
 * conda-forge (bot picks up from PyPI)
-* astroconda
 * Zenodo
 
 # How to release on GitHub
@@ -23,7 +22,6 @@ Check the logs under Actions. This should be done automatically when a GitHub Re
 
 # Other release outlets
 
-* Open a PR on `astroconda/astroconda-contrib` to update recipe.
 * Wait for a notification from `conda-forge` feedstock, review its PR, fix (if needed), and merge.
 * Download the release tarball from PyPI and upload it to Zenodo.
 * Check https://readthedocs.org/projects/acstools/builds/
