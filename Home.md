@@ -1,7 +1,7 @@
 # Where to release
 
+* PyPI (bot picks up from tag push)
 * GitHub
-* PyPI (bot picks up from GitHub release)
 * conda-forge (bot picks up from PyPI)
 * Zenodo (bot picks up from GitHub release)
 
@@ -14,11 +14,12 @@
 5. Optional: Remove files not under version control: `git clean -xdf`
 6. Tag the release (replace `X.Y.Z` with real version number; replace `-s` with `-a` if you do not have GPG): `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"`
 7. Push the tag (replace `X.Y.Z` with real version number; replace `upstream` with whatever you name the repo that points to this repo, not your fork): `git push upstream X.Y.Z`
-8. Edit release tag on GitHub to add change log and publish release.
+8. Wait for the "Wheel building" (https://github.com/spacetelescope/acstools/actions/workflows/publish-to-pypi.yml) job associated with your release tag to finish running and make sure it succeeds.
+9. Edit release tag on GitHub to add change log and publish release.
 
 # How to release on PyPI
 
-Check the logs under https://github.com/spacetelescope/acstools/actions/workflows/publish-to-pypi.yml . This should be done automatically when a GitHub Release is made. If successful, you will see it on https://pypi.org/project/acstools/ . If it failed, you have to fix whatever that failed and go through the release process above again.
+Check the logs under https://github.com/spacetelescope/acstools/actions/workflows/publish-to-pypi.yml . This should be done automatically when a new tag is pushed out. If successful, you will see it on https://pypi.org/project/acstools/ . If it failed, you have to fix whatever that failed and go through the release process above again.
 
 # Other release outlets
 
