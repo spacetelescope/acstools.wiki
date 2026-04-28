@@ -24,7 +24,7 @@ Check the logs under https://github.com/spacetelescope/acstools/actions/workflow
 # Other release outlets
 
 * Wait for a notification from `conda-forge` feedstock, review its PR, fix (if needed), and merge.
-* Check acstools page on Zenodo.
+* Check acstools page on Zenodo (https://zenodo.org/records/19857779; look for newest version on right menu)
 
 # Lack of milestone
 
