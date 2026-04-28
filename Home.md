@@ -15,7 +15,7 @@
 6. Tag the release (replace `X.Y.Z` with real version number; replace `-s` with `-a` if you do not have GPG): `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"`
 7. Push the tag (replace `X.Y.Z` with real version number; replace `upstream` with whatever you name the repo that points to this repo, not your fork): `git push upstream X.Y.Z`
 8. Wait for the "Wheel building" (https://github.com/spacetelescope/acstools/actions/workflows/publish-to-pypi.yml) job associated with your release tag to finish running and make sure it succeeds.
-9. Edit release tag on GitHub to add change log and publish release.
+9. Edit release tag on GitHub to add change log and publish release. Go to "Tags" on main page --> click the latest one --> Click "create release from tag" --> Set title to "X.Y.Z Release Notes" --> "Hit the button to automatically generate release notes" --> Remove infrastructure-related commits (e.g., "TST*", "bump actions"). Add anything else worth noting (the commits should catch worthwhile updates though) --> Hit release.
 
 # How to release on PyPI
 
