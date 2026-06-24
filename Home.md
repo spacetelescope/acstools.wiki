@@ -1,6 +1,6 @@
 # Where to release
 
-* PyPI (bot picks up from tag push)
+* PyPI (bot picks up from GitHub release)
 * GitHub
 * conda-forge (bot picks up from PyPI)
 * Zenodo (bot picks up from GitHub release)
