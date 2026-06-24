@@ -15,13 +15,13 @@
 6. Tag the release (replace `X.Y.Z` with real version number; replace `-s` with `-a` if you do not have GPG): `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"`
 7. Push the tag (replace `X.Y.Z` with real version number; replace `upstream` with whatever you name the repo that points to this repo, not your fork): `git push upstream X.Y.Z`
 8. Publish GitHub Release from the tag.
-9. Wait for the "Wheel building" (https://github.com/spacetelescope/acstools/actions/workflows/publish-to-pypi.yml) job associated with your release tag to finish running and make sure it succeeds.
+9. Wait for the "Wheel building" (https://github.com/spacetelescope/acstools/actions/workflows/build.yml) job associated with your release tag to finish running and make sure it succeeds.
 10. Edit release tag on GitHub to add change log and publish release. Go to "Tags" on main page --> click the latest one --> Click "create release from tag" --> Set title to "X.Y.Z Release Notes" --> "Hit the button to automatically generate release notes" --> Remove infrastructure-related commits (e.g., "TST*", "bump actions"). Add anything else worth noting (the commits should catch worthwhile updates though) --> Hit release.
 11. Send Webmaster (current = Meaghan McDonald) a message that there's a new version. Include a the top highlighted changes from the "Release Notes"
 
 # How to release on PyPI
 
-Check the logs under https://github.com/spacetelescope/acstools/actions/workflows/publish-to-pypi.yml . This should be done automatically when a new tag is pushed out. If successful, you will see it on https://pypi.org/project/acstools/ . If it failed, you have to fix whatever that failed and go through the release process above again.
+Check the logs under https://github.com/spacetelescope/acstools/actions/workflows/build.yml . This should be done automatically when a new tag is pushed out. If successful, you will see it on https://pypi.org/project/acstools/ . If it failed, you have to fix whatever that failed and go through the release process above again.
 
 # Other release outlets
 
