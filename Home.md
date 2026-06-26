@@ -33,4 +33,51 @@ This is a low-traffic package. Therefore, there is no milestone being used to tr
 
 # Regression tests
 
-(Write something here)
+## Download and configure jfrog
+
+See https://github.com/spacetelescope/jwst/wiki/Maintaining-Regression-Tests#download-and-configure-jfrog
+
+## Running regression tests locally
+
+Set up environment variables and CRDS; e.g.:
+
+```shell
+export jref="/grp/crds/cache/references/hst/"
+export CRDS_PATH="/path/to/local/crds_cache"
+export CRDS_SERVER_URL="https://hst-crds.stsci.edu"
+```
+
+To set up local checkout of "big data" to `$HOME` (though it is preferable to store them to a disk that is physically close to the CPU, e.g., `/internal/1`):
+
+```sh
+mkdir ~/test_bigdata
+mkdir ~/test_bigdata/scsb-hstcal
+cd ~/test_bigdata/scsb-hstcal
+jfrog rt dl "scsb-hstcal/dev/*" ./
+export TEST_BIGDATA=$HOME/test_bigdata/
+```
+
+Note that `scsb-hstcal` is the same directory as [the one used by hstcal](https://github.com/spacetelescope/hstcal/wiki/Running-regression-tests-locally). Therefore, please be careful when you add/remove files from this directory.
+
+To run all the tests from `acstools` source checkout root directory:
+
+```sh
+pytest tests/ -s -v[v] --durations=0 --bigdata --slow [--run-slow] --basetemp=/path/to/pytest_output/ &> test_output.log
+```
+
+## New input/truth file
+
+Okify currently does not work. Manually copy them over to Artifactory.
+
+## Re-sync local TEST_BIGDATA
+
+See https://github.com/spacetelescope/hstcal/wiki/Running-regression-tests-locally#re-sync-local-test_bigdata
+
+## Run tests for a pull request
+
+See https://github.com/spacetelescope/RegressionTests/blob/main/docs/running_regression_tests.md
+
+## Also see
+
+* https://github.com/spacetelescope/jwst/wiki
+* https://github.com/spacetelescope/hstcal/wiki
