@@ -62,7 +62,7 @@ Note that `scsb-hstcal` is the same directory as [the one used by hstcal](https:
 To run all the tests from `acstools` source checkout root directory:
 
 ```sh
-pytest tests/ -s -v[v] --durations=0 --bigdata --slow [--run-slow] --basetemp=/path/to/pytest_output/ &> test_output.log
+pytest -s -v[v] --durations=0 --bigdata --slow [--run-slow] --basetemp=/path/to/pytest_output/ &> test_output.log
 ```
 
 ## New input/truth file
