@@ -20,7 +20,7 @@
 
 # How to release on PyPI
 
-Check the logs under https://github.com/spacetelescope/acstools/actions/workflows/build.yml . This should be done automatically when a new tag is pushed out. If successful, you will see it on https://pypi.org/project/acstools/ . If it failed, you have to fix whatever that failed and go through the release process above again.
+Check the logs under https://github.com/spacetelescope/acstools/actions/workflows/build.yml . This should be done automatically when a new release is pushed out. If successful, you will see it on https://pypi.org/project/acstools/ . If it failed, you have to fix whatever that failed and go through the release process above again.
 
 # Other release outlets
 
